@@ -11,7 +11,7 @@ BMad custom module for generating, validating, and maintaining SRS documents (D-
 ## Installation
 
 ```bash
-npx bmad-method install --custom-source https://github.com/<your-org>/bmad-srs-document
+npx bmad-method install --modules bmm,tea --custom-source https://github.com/hanhnt2-hblab/bmad-srs-document.git
 ```
 
 Select "HBLAB SRS Forge" when prompted.
