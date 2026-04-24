@@ -1,0 +1,25 @@
+{
+  "name": "bmad-srs-document",
+  "owner": { "name": "HBLAB" },
+  "license": "UNLICENSED",
+  "homepage": "",
+  "repository": "",
+  "keywords": ["bmad", "srs", "japanese-enterprise", "requirements", "architecture", "database-design"],
+  "plugins": [
+    {
+      "name": "bmad-srs-document",
+      "source": "./",
+      "description": "Generate, validate, and maintain SRS documents (D-01→D-32) following Japanese enterprise documentation standards",
+      "version": "1.0.0",
+      "author": { "name": "HBLAB" },
+      "skills": [
+        "./src/srs-setup",
+        "./src/srs-d02-requirements",
+        "./src/srs-d10-system-architecture",
+        "./src/srs-d15-external-interface",
+        "./src/srs-d19-entity-list",
+        "./src/srs-d20-table-definition"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "bmad-srs-document",
+  "version": "1.0.0",
+  "description": "HBLAB SRS Forge — Generate, validate, and maintain SRS documents (D-01→D-32) following Japanese enterprise documentation standards",
+  "license": "UNLICENSED",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": [
+    "bmad",
+    "srs",
+    "japanese-enterprise",
+    "requirements",
+    "architecture",
+    "database-design"
+  ]
+}

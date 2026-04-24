@@ -1,0 +1,58 @@
+code: srs
+name: "HBLAB SRS Forge"
+header: "Japanese SRS document creation following D-01→D-32 standard"
+subheader: "Structured document workflows for enterprise system requirements specification"
+description: "Generate, validate, and maintain SRS documents (D-01→D-32) following Japanese enterprise documentation standards. Expansion module — requires BMM."
+default_selected: false
+module_version: 1.0.0
+
+srs_artifacts:
+  prompt: "Where should SRS documents be stored?"
+  default: "{output_folder}/srs-artifacts"
+  result: "{project-root}/{value}"
+
+srs_filename_language:
+  prompt: "Document filename language?"
+  default: "ja"
+  result: "{value}"
+  single-select:
+    - value: "ja"
+      label: "Japanese filenames (D-01_企画書.md)"
+    - value: "en"
+      label: "English filenames (D-01_ProjectPlan.md)"
+
+srs_bilingual:
+  prompt: "Generate bilingual documents (JP + VN/EN)?"
+  default: "true"
+  result: "{value}"
+  single-select:
+    - value: "true"
+      label: "Yes - Generate both JP and VN/EN versions"
+    - value: "false"
+      label: "No - Single language only"
+
+srs_project_mode:
+  prompt: "Project mode?"
+  default: "greenfield"
+  result: "{value}"
+  single-select:
+    - value: "greenfield"
+      label: "Greenfield (top-down D-01→D-20)"
+    - value: "brownfield"
+      label: "Brownfield (bottom-up from existing system)"
+    - value: "feature"
+      label: "Feature-scoped (delta documents only)"
+
+srs_source_docs:
+  prompt: "Path to existing source/reference documents?"
+  default: "source"
+  result: "{project-root}/{value}"
+
+directories:
+  - "{srs_artifacts}"
+
+post-install-notes: |
+  HBLAB SRS Forge installed successfully!
+  Required: BMM module must be installed first.
+  External tools (optional): PlantUML (for D-05), Mermaid CLI (for D-06, D-10).
+  Start with: [D02] Create Requirements or [D10] Create System Architecture.
